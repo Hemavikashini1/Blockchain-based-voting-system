@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain</title>
+</head>
+<body>
+    <h2>Blockchain</h2>
+
+    <p><b>Chain Valid:</b> {{ "✔️ Yes" if valid else "❌ No" }}</p>
+
+    {% for block in chain %}
+        <hr>
+        <h3>Block {{ block.index }}</h3>
+        <p><b>Vote Data:</b> {{ block.vote_data }}</p>
+        <p><b>Timestamp:</b> {{ block.timestamp }}</p>
+        <p><b>Hash:</b> {{ block.hash }}</p>
+        <p><b>Previous Hash:</b> {{ block.previous_hash }}</p>
+    {% endfor %}
+</body>
+</html>
+
